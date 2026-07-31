@@ -1,0 +1,395 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.header {
+    width: 100%;
+    height: 80px;
+    background: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+
+/* =================
+   LEFT SIDE
+================= */
+
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+
+.spotify-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+
+.home-btn {
+    width: 52px;
+    height: 52px;
+    background: #202020;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+
+.home-btn:hover {
+    background: #2d2d2d;
+}
+
+
+
+.search-box {
+
+    width: 600px;
+    height: 50px;
+    background: #202020;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+
+}
+
+
+.search-icon {
+    color: #b3b3b3;
+    font-size: 18px;
+}
+
+
+.search-box input {
+
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+    margin-left: 12px;
+
+}
+
+
+
+.search-box input::placeholder {
+
+    color: #b3b3b3;
+
+}
+
+
+
+.library-icon {
+
+    color: #b3b3b3;
+    font-size: 20px;
+    border-left: 1px solid #666;
+    padding-left: 15px;
+    cursor: pointer;
+
+}
+
+
+
+
+/* =================
+   RIGHT SIDE
+================= */
+
+
+.header-right {
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+}
+
+
+
+.premium-btn {
+
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    background: white;
+    color: black;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+
+}
+
+
+.premium-btn:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+
+
+.install-btn {
+
+    border: none;
+    background: transparent;
+    color: #b3b3b3;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+
+
+
+.install-btn:hover {
+
+    color: white;
+
+}
+
+
+
+
+.icon {
+
+    color: #b3b3b3;
+    font-size: 18px;
+    cursor: pointer;
+
+}
+
+
+.icon:hover {
+
+    color: white;
+
+}
+
+
+
+
+
+/* =================
+   PROFILE
+================= */
+
+
+.profile-container {
+
+    position: relative;
+
+}
+
+
+
+.profile-box {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+
+}
+
+
+
+.profile-circle {
+
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #ff5c8d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+
+
+.profile-name {
+
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+
+
+
+
+
+/* =================
+   PROFILE DROPDOWN
+================= */
+
+
+.profile-menu {
+
+    position: absolute;
+    right: 0;
+    top: 55px;
+
+    width: 260px;
+
+    background: #181818;
+
+    color: white;
+
+    padding: 18px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+    z-index: 999;
+
+}
+
+
+
+.profile-info {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
+
+
+.profile-info h4 {
+
+    font-size: 16px;
+    margin-bottom: 5px;
+
+}
+
+
+
+.profile-info p {
+
+    color: #b3b3b3;
+    font-size: 13px;
+
+}
+
+
+
+.profile-circle.big {
+
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+
+}
+
+
+
+
+.profile-menu hr {
+
+    border: 0;
+    border-top: 1px solid #333;
+
+    margin: 15px 0;
+
+}
+
+
+
+.profile-menu p {
+
+    padding: 12px;
+
+    margin: 5px 0;
+
+    cursor: pointer;
+
+    border-radius: 6px;
+
+    color: white;
+
+}
+
+
+
+.profile-menu p:hover {
+
+    background: #2a2a2a;
+
+}
+
+
+
+
+
+/* =================
+   RESPONSIVE
+================= */
+
+
+@media(max-width:1100px) {
+
+    .search-box {
+
+        width: 350px;
+
+    }
+
+
+    .profile-name {
+
+        display: none;
+
+    }
+
+}
+
+
+
+@media(max-width:800px) {
+
+    .search-box {
+
+        display: none;
+
+    }
+
+
+    .premium-btn {
+
+        display: none;
+
+    }
+
+}

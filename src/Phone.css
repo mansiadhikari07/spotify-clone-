@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #121212;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.continue-box {
+  width: 450px;
+  background-color: #121212;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.logo-image {
+  width: 32px;
+  height: 32px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.logo {
+  color: white;
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+
+.phonenumber-label {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+/* Phone Number Section */
+.phone-input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.country-code {
+  width: 80px;
+  height: 52px;
+  border: 1px solid #727272;
+  border-radius: 4px;
+  color: white;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.phone-input {
+  flex: 1;
+  height: 52px;
+  padding: 0 15px;
+  border: 1px solid #727272;
+  border-radius: 4px;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.phone-input::placeholder {
+  color: #b3b3b3;
+}
+
+.phone-input:focus {
+  border: 2px solid white;
+}
+
+.country-code:hover,
+.phone-input:hover {
+  border-color: white;
+}
+
+/* Continue Button */
+.continue-btn {
+  width: 100%;
+  height: 52px;
+  background: #1ed760;
+  color: black;
+  border: none;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.continue-btn:hover {
+  background: #3be477;
+  transform: scale(1.02);
+}
+
+.or-divider {
+  display: flex;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: #3d3d3d;
+}
+
+.or-text {
+  color: white;
+  margin: 0 15px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Social Buttons */
+.email-btn,
+.google-btn,
+.facebook-btn,
+.apple-btn {
+  width: 100%;
+  height: 52px;
+  background: transparent;
+  color: white;
+  border: 1px solid #727272;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: 0.2s;
+}
+
+.email-btn:hover,
+.google-btn:hover,
+.facebook-btn:hover,
+.apple-btn:hover {
+  border-color: white;
+  background: #1b1b1b;
+}
+
+.email-icon {
+  font-size: 22px;
+  color: white;
+}
+
+.google-icon {
+  font-size: 20px;
+}
+
+.facebook-icon {
+  font-size: 22px;
+  color: #1877f2;
+}
+
+.apple-icon {
+  font-size: 22px;
+}
+
+/* Divider */
+hr {
+  border: none;
+  height: 1px;
+  background: #2d2d2d;
+  margin: 30px 0;
+}
+
+/* Sign Up */
+.signup-text {
+  color: #b3b3b3;
+  font-size: 16px;
+}
+
+.signup-link {
+  color: white;
+  font-weight: bold;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.signup-link:hover {
+  color: #1ed760;
+}

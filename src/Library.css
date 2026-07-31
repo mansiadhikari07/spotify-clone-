@@ -1,0 +1,121 @@
+.library {
+    width: 350px;
+    flex: 0 0 350px;
+
+    background: #121212;
+    padding: 18px;
+    border-radius: 10px;
+
+    height: calc(100vh - 106px);
+    /* Header + padding ke hisaab se */
+    overflow: hidden;
+    /* Sidebar scroll band */
+    position: sticky;
+    top: 0;
+}
+
+/* ================= HEADER ================= */
+
+.library-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.library-header h3 {
+    font-size: 24px;
+}
+
+.create-btn {
+    background: #2a2a2a;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.create-btn:hover {
+    background: #3b3b3b;
+}
+
+/* ================= CARDS ================= */
+
+.card {
+    background: #242424;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+.card h4 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.card p {
+    color: #d1d1d1;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.card button {
+    border: none;
+    background: white;
+    color: black;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .2s;
+}
+
+.card button:hover {
+    transform: scale(1.03);
+}
+
+/* ================= FOOTER ================= */
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #b3b3b3;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+/* ================= LANGUAGE ================= */
+
+.language-btn {
+    margin-top: 25px;
+    border: 1px solid #777;
+    background: transparent;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.language-btn:hover {
+    border-color: white;
+}

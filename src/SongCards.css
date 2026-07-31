@@ -1,0 +1,67 @@
+.song-card {
+  width: 180px;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+}
+
+.song-card:hover {
+  background: #1f1f1f;
+}
+
+.song-image-box {
+  position: relative;
+}
+
+.song-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.play-btn {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #1db954;
+  color: black;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.song-card:hover .play-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.play-btn:hover {
+  transform: scale(1.1);
+}
+
+.song-title {
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 12px;
+  line-height: 1.4;
+}
+
+.song-artist {
+  color: #b3b3b3;
+  font-size: 14px;
+  margin-top: 6px;
+  line-height: 1.5;
+}

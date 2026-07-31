@@ -1,0 +1,147 @@
+.home {
+  background: #121212;
+  color: white;
+  padding: 25px;
+
+  min-height: 100vh;
+  overflow: visible;
+  overflow-x: hidden;
+
+  box-sizing: border-box;
+}
+
+.home::-webkit-scrollbar {
+  width: 8px;
+}
+
+.home::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0 15px;
+}
+
+.section-title h2 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.section-title span {
+  color: #b3b3b3;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.section-title span:hover {
+  color: white;
+}
+
+.cards {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.cards::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  width: 180px;
+  min-width: 180px;
+  padding: 12px;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  transition: background .3s ease;
+  flex-shrink: 0;
+}
+
+.card:hover {
+  background: #1f1f1f;
+}
+
+.image-box {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  overflow: hidden;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.image-box img.circle {
+  border-radius: 50%;
+}
+
+/* Artist Images */
+.card img.circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card h4 {
+  margin-top: 12px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.card p {
+  margin-top: 5px;
+  color: #b3b3b3;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.play {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #1ed760;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity .25s ease,
+    transform .25s ease,
+    box-shadow .25s ease,
+    background .25s ease;
+  box-shadow: 0 15px 20px rgba(0, 0, 0, .35);
+}
+
+.play-icon {
+  color: #000;
+  font-size: 40px;
+  margin-left: 8px;
+}
+
+.card:hover .play {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.play:hover {
+  background: #3be477;
+  transform: translateY(0) scale(1.08);
+}
+

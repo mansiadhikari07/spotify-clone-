@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: white;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #121212;
+}
+
+.continue-box {
+  width: 450px;
+  background-color: #121212;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Spotify Logo */
+.logo-image {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+/* Heading */
+.logo {
+  color: white;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 35px;
+}
+
+/* Email Label */
+.email-label {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+/* Email Input Box */
+.input-box {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  background: #121212;
+  border: 1px solid #727272;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.input-box::placeholder {
+  color: #b3b3b3;
+}
+
+.input-box:hover {
+  border-color: white;
+}
+
+.input-box:focus {
+  border: 2px solid white;
+}
+
+
+/* Continue Button */
+.continue-btn {
+  width: 100%;
+  height: 52px;
+  background: #1ed760;
+  color: black;
+  border: none;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.continue-btn:hover {
+  background: #1fdf64;
+}
+
+
+/* OR Divider */
+.or-divider {
+  display: flex;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: #3f3f3f;
+}
+
+.or-text {
+  color: white;
+  margin: 0 15px;
+  font-size: 14px;
+}
+
+
+/* All Login Buttons */
+.phone-btn,
+.google-btn,
+.facebook-btn,
+.apple-btn {
+  width: 100%;
+  height: 52px;
+  background: transparent;
+  color: white;
+  border: 1px solid #727272;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+
+.phone-btn:hover,
+.google-btn:hover,
+.facebook-btn:hover,
+.apple-btn:hover {
+  border-color: white;
+  background: #1b1b1b;
+}
+
+
+/* Icons */
+.phone-icon {
+  font-size: 18px;
+}
+
+.google-icon {
+  font-size: 22px;
+}
+
+.facebook-icon {
+  font-size: 22px;
+}
+
+.apple-icon {
+  font-size: 24px;
+}
+
+
+/* Horizontal Line */
+hr {
+  border: none;
+  height: 1px;
+  background: #2d2d2d;
+  margin: 30px 0;
+}
+
+
+/* Signup */
+.signup-text {
+  color: #b3b3b3;
+  font-size: 16px;
+}
+
+.signup-link {
+  color: white;
+  font-weight: bold;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.signup-link:hover {
+  color: black;
+}
+
+
+/* Error Message */
+.message {
+  color: #ff4d4d;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+
+  .continue-box {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .logo {
+    font-size: 32px;
+  }
+
+}

@@ -1,0 +1,115 @@
+.artist-page {
+  min-height: 100vh;
+  background: #121212;
+  color: white;
+}
+
+.artist-header {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 50px;
+  background: linear-gradient(180deg, #535353, #121212);
+}
+
+.artist-image {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.artist-info h1 {
+  font-size: 70px;
+  margin: 10px 0;
+}
+
+.artist-info p {
+  color: #ddd;
+  font-size: 18px;
+}
+
+.verified {
+  color: #1db954;
+  font-weight: bold;
+}
+
+.play-btn {
+  margin-top: 25px;
+  padding: 14px 38px;
+  border: none;
+  border-radius: 30px;
+  background: #1db954;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.play-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ========================= */
+/* Songs Section */
+/* ========================= */
+
+.artist-songs {
+  padding: 30px 50px;
+}
+
+.artist-songs h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.song-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.song-row:hover {
+  background: #2a2a2a;
+}
+
+.song-row img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.song-info {
+  flex: 1;
+}
+
+.song-info h4 {
+  margin: 0;
+  font-size: 18px;
+  color: white;
+}
+
+.song-info p {
+  margin: 5px 0 0;
+  color: #b3b3b3;
+  font-size: 14px;
+}
+
+.song-number {
+  width: 30px;
+  text-align: center;
+  color: #b3b3b3;
+  font-size: 16px;
+}
+
+.song-duration {
+  color: #b3b3b3;
+  font-size: 14px;
+}

@@ -1,0 +1,205 @@
+.album-page {
+    background: linear-gradient(to bottom, #4d4d4d 0%, #2a2a2a 30%, #121212 65%, #121212 100%);
+    color: white;
+    min-height: 100vh;
+    padding: 35px;
+    padding-bottom: 120px;
+}
+
+/* ================= HEADER ================= */
+
+.album-header {
+    display: flex;
+    align-items: flex-end;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.album-header img {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.6);
+}
+
+.album-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.album-type {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.album-info h1 {
+    font-size: 72px;
+    font-weight: 900;
+    margin: 0;
+    line-height: 1;
+}
+
+.album-meta {
+    margin-top: 18px;
+    color: #b3b3b3;
+    font-size: 15px;
+}
+
+/* ================= BUTTONS ================= */
+
+.album-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.play-btn {
+    background: #1db954;
+    color: black;
+    border: none;
+    border-radius: 50px;
+    padding: 14px 34px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    transition: .25s;
+}
+
+.play-btn:hover {
+    transform: scale(1.05);
+    background: #1ed760;
+}
+
+.icon-btn {
+    font-size: 30px;
+    color: #b3b3b3;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.icon-btn:hover {
+    color: white;
+    transform: scale(1.12);
+}
+
+/* ================= TABLE ================= */
+
+.song-table {
+    margin-top: 30px;
+}
+
+.table-head {
+    display: grid;
+    grid-template-columns: 60px 1fr 90px;
+    color: #b3b3b3;
+    border-bottom: 1px solid #3d3d3d;
+    padding: 14px 12px;
+    font-size: 14px;
+}
+
+.song-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 90px;
+    align-items: center;
+
+    padding: 14px 12px;
+
+    border-radius: 6px;
+
+    transition: .2s;
+}
+
+.song-row:hover {
+    background: #2a2a2a;
+    cursor: pointer;
+}
+
+.song-row span:first-child {
+    color: #b3b3b3;
+}
+
+.song-row span:nth-child(2) {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.song-row span:last-child {
+    text-align: right;
+    color: #b3b3b3;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .album-header{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+    }
+
+    .album-header img{
+        width:200px;
+        height:200px;
+    }
+
+    .album-info{
+        align-items:center;
+    }
+
+    .album-info h1{
+        font-size:48px;
+    }
+
+    .album-actions{
+        justify-content:center;
+    }
+
+    .table-head,
+    .song-row{
+        grid-template-columns:45px 1fr 70px;
+    }
+
+}
+
+.album-play {
+    margin: 35px 0;
+}
+
+.album-play-btn {
+    width: 58px;
+    height: 58px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #1db954;
+    color: black;
+
+    font-size: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.4);
+}
+
+.album-play-btn:hover {
+    transform: scale(1.08);
+    background: #1ed760;
+}

@@ -1,0 +1,45 @@
+.chart-page {
+  padding: 30px;
+  color: white;
+  background: #121212;
+  min-height: 100vh;
+}
+
+.chart-page h1 {
+  margin-bottom: 25px;
+}
+
+.chart-song {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chart-song:hover {
+  background: #1f1f1f;
+}
+
+.chart-song img {
+  width: 65px;
+  height: 65px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.song-info {
+  flex: 1;
+}
+
+.song-info h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.song-info p {
+  margin-top: 4px;
+  color: #b3b3b3;
+}
