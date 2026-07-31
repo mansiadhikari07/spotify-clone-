@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Ignore environment files
+.env
+backend/node-mysql-api/.env
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
