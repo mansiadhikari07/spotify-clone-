@@ -70,6 +70,20 @@ function Album({ setCurrentSong, setSongList }) {
 
             <FaEllipsisH className="icon-btn" />
           </div>
+
+          <div className="album-play">
+            <button
+              className="album-play-btn"
+              onClick={() => {
+                if (songs.length > 0) {
+                  setSongList(songs);
+                  setCurrentSong(songs[0]);
+                }
+              }}
+            >
+              <FaPlay />
+            </button>
+          </div>
         </div>
       </div>
 

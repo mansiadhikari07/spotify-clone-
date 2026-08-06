@@ -1,149 +1,159 @@
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.header{
-  height:64px;
-  background:#000;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:0 24px;
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+
+  background: #000;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 25px;
+
+  z-index: 1000;
 }
 
 /* Left */
 
-.left{
-  display:flex;
-  align-items:center;
-  gap:18px;
+.left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
 }
 
 /* Spotify Logo */
 
-.logo-img{
-    width:32px;
-    height:32px;
-    object-fit:contain;
-    cursor:pointer;
+.logo-img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  cursor: pointer;
 }
 
 
 /* Home */
 
-.icon-btn{
-  width:48px;
-  height:48px;
-  border:none;
-  border-radius:50%;
-  background:#1f1f1f;
-  color:#fff;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  font-size:20px;
-  cursor:pointer;
-  transition:.2s;
+.icon-btn {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #1f1f1f;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  cursor: pointer;
+  transition: .2s;
 }
 
-.icon-btn:hover{
-  background:#2b2b2b;
+.icon-btn:hover {
+  background: #2b2b2b;
 }
 
 
 /* Search */
 
-.search-box{
-  width:475px;
-  height:48px;
-  background:#242424;
-  border-radius:999px;
-  display:flex;
-  align-items:center;
-  padding:0 16px;
+.search-box {
+  width: 475px;
+  height: 48px;
+  background: #242424;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
 }
 
-.search-box:hover{
-  background:#2d2d2d;
-}
-
-
-.search-icon{
-  color:#b3b3b3;
-  font-size:18px;
+.search-box:hover {
+  background: #2d2d2d;
 }
 
 
-.search-box input{
-  flex:1;
-  height:100%;
-  border:none;
-  outline:none;
-  background:transparent;
-  color:white;
-  padding:0 14px;
-  font-size:15px;
+.search-icon {
+  color: #b3b3b3;
+  font-size: 18px;
 }
 
 
-.search-box input::placeholder{
-  color:#b3b3b3;
+.search-box input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  padding: 0 14px;
+  font-size: 15px;
 }
 
 
-.library-icon{
-  color:#b3b3b3;
-  font-size:20px;
-  border-left:1px solid #666;
-  padding-left:14px;
+.search-box input::placeholder {
+  color: #b3b3b3;
+}
+
+
+.library-icon {
+  color: #b3b3b3;
+  font-size: 20px;
+  border-left: 1px solid #666;
+  padding-left: 14px;
 }
 
 
 
 /* Right */
 
-.right{
-  display:flex;
-  align-items:center;
-  gap:22px;
+.right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
 }
 
 
-.right a{
-  text-decoration:none;
-  color:#b3b3b3;
-  font-size:15px;
-  font-weight:700;
+.right a {
+  text-decoration: none;
+  color: #b3b3b3;
+  font-size: 15px;
+  font-weight: 700;
 }
 
 
-.right a:hover{
-  color:white;
+.right a:hover {
+  color: white;
 }
 
 
-.divider{
-  width:1px;
-  height:25px;
-  background:white;
+.divider {
+  width: 1px;
+  height: 25px;
+  background: white;
 }
 
 
 
-.install-btn{
-  background:none;
-  border:none;
-  color:#b3b3b3;
-  font-size:15px;
-  font-weight:700;
-  cursor:pointer;
+.install-btn {
+  background: none;
+  border: none;
+  color: #b3b3b3;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
 }
 
 
-.install-btn:hover{
-  color:white;
+.install-btn:hover {
+  color: white;
 }
 
 
@@ -153,33 +163,33 @@
 /* ========================= */
 
 
-.profile-container{
-  position:relative;
+.profile-container {
+  position: relative;
 }
 
 
 
-.profile-btn{
+.profile-btn {
 
-  background:none;
-  border:none;
-  color:white;
+  background: none;
+  border: none;
+  color: white;
 
-  font-size:36px;
+  font-size: 36px;
 
-  cursor:pointer;
+  cursor: pointer;
 
-  display:flex;
-  align-items:center;
-  justify-content:center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
 }
 
 
 
-.profile-btn:hover{
+.profile-btn:hover {
 
-  transform:scale(1.05);
+  transform: scale(1.05);
 
 }
 
@@ -188,27 +198,27 @@
 /* Dropdown Box */
 
 
-.profile-menu{
+.profile-menu {
 
-  position:absolute;
+  position: absolute;
 
-  right:0;
+  right: 0;
 
-  top:50px;
+  top: 50px;
 
-  width:270px;
+  width: 270px;
 
-  background:#282828;
+  background: #282828;
 
-  border-radius:12px;
+  border-radius: 12px;
 
-  padding:15px;
+  padding: 15px;
 
-  color:white;
+  color: white;
 
-  z-index:999;
+  z-index: 999;
 
-  box-shadow:0 8px 25px rgba(0,0,0,0.5);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
 
 }
 
@@ -217,58 +227,58 @@
 /* User Info */
 
 
-.profile-header{
+.profile-header {
 
-  display:flex;
+  display: flex;
 
-  align-items:center;
+  align-items: center;
 
-  gap:12px;
-
-}
-
-
-
-.profile-header svg{
-
-  font-size:50px;
+  gap: 12px;
 
 }
 
 
 
-.profile-header h4{
+.profile-header svg {
 
-  margin:0;
-
-  font-size:16px;
-
-  color:white;
+  font-size: 50px;
 
 }
 
 
 
-.profile-header p{
+.profile-header h4 {
 
-  margin-top:5px;
+  margin: 0;
 
-  color:#b3b3b3;
+  font-size: 16px;
 
-  font-size:13px;
+  color: white;
+
+}
+
+
+
+.profile-header p {
+
+  margin-top: 5px;
+
+  color: #b3b3b3;
+
+  font-size: 13px;
 
 }
 
 
 
 
-.profile-menu hr{
+.profile-menu hr {
 
-  border:none;
+  border: none;
 
-  border-top:1px solid #555;
+  border-top: 1px solid #555;
 
-  margin:15px 0;
+  margin: 15px 0;
 
 }
 
@@ -277,26 +287,26 @@
 /* Menu Items */
 
 
-.profile-menu p{
+.profile-menu p {
 
-  padding:12px;
+  padding: 12px;
 
-  margin:5px 0;
+  margin: 5px 0;
 
-  border-radius:8px;
+  border-radius: 8px;
 
-  cursor:pointer;
+  cursor: pointer;
 
-  font-size:15px;
+  font-size: 15px;
 
-  color:white;
+  color: white;
 
 }
 
 
 
-.profile-menu p:hover{
+.profile-menu p:hover {
 
-  background:#3e3e3e;
+  background: #3e3e3e;
 
 }

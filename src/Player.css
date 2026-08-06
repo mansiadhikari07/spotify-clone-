@@ -1,260 +1,257 @@
-.player {
-    position: fixed;
-    bottom: 0;
-    left: 0;
+    .player {
+        position: relative;
 
-    width: 100%;
-    height: 90px;
+        width: 100%;
+        height: 90px;
+        background: #181818;
+        color: white;
 
-    background: #181818;
-    color: white;
+        display: flex;
+        align-items: center;
 
-    display: flex;
-    align-items: center;
+        padding: 10px 20px;
 
-    padding: 10px 20px;
+        z-index: 1000;
 
-    z-index: 1000;
+        box-sizing: border-box;
+    }
 
-    box-sizing: border-box;
-}
 
+    /* Song Image */
 
-/* Song Image */
+    .player img {
 
-.player img {
+        width: 70px;
+        height: 70px;
 
-    width: 70px;
-    height: 70px;
+        object-fit: cover;
 
-    object-fit: cover;
+        border-radius: 8px;
+    }
 
-    border-radius: 8px;
-}
 
+    /* Song Info */
 
-/* Song Info */
+    .player-info {
 
-.player-info {
+        width: 220px;
 
-    width: 220px;
+        margin-left: 15px;
 
-    margin-left: 15px;
+    }
 
-}
 
+    .player-info h3 {
 
-.player-info h3 {
+        margin: 0;
 
-    margin: 0;
+        font-size: 15px;
 
-    font-size: 15px;
+        white-space: nowrap;
 
-    white-space: nowrap;
+        overflow: hidden;
 
-    overflow: hidden;
+        text-overflow: ellipsis;
 
-    text-overflow: ellipsis;
+    }
 
-}
 
+    .player-info p {
 
-.player-info p {
+        margin: 5px 0;
 
-    margin: 5px 0;
+        color: #b3b3b3;
 
-    color: #b3b3b3;
+        font-size: 13px;
 
-    font-size: 13px;
+    }
 
-}
 
 
+    /* Main Controls */
 
-/* Main Controls */
+    .controls {
 
-.controls {
+        flex: 1;
 
-    flex: 1;
+        display: flex;
 
-    display: flex;
+        flex-direction: column;
 
-    flex-direction: column;
+        align-items: center;
 
-    align-items: center;
+    }
 
-}
 
 
+    /* Top Buttons */
 
-/* Top Buttons */
+    .player-buttons {
 
-.player-buttons {
+        display: flex;
 
-    display: flex;
+        align-items: center;
 
-    align-items: center;
+        justify-content: center;
 
-    justify-content: center;
+        gap: 20px;
 
-    gap: 20px;
+    }
 
-}
 
 
+    .player-buttons button {
 
-.player-buttons button {
+        background: transparent;
 
-    background: transparent;
+        color: white;
 
-    color:white;
+        border: none;
 
-    border:none;
+        cursor: pointer;
 
-    cursor:pointer;
+        font-size: 18px;
 
-    font-size:18px;
+        display: flex;
 
-    display:flex;
+        align-items: center;
 
-    align-items:center;
+        justify-content: center;
 
-    justify-content:center;
+    }
 
-}
 
 
+    .player-buttons button:hover {
 
-.player-buttons button:hover {
+        color: #1db954;
 
-    color:#1db954;
+        transform: scale(1.1);
 
-    transform:scale(1.1);
+    }
 
-}
 
 
+    /* Play Button */
 
-/* Play Button */
+    .player-buttons button:nth-child(3) {
 
-.player-buttons button:nth-child(3){
+        background: white;
 
-    background:white;
+        color: black;
 
-    color:black;
+        width: 38px;
 
-    width:38px;
+        height: 38px;
 
-    height:38px;
+        border-radius: 50%;
 
-    border-radius:50%;
+    }
 
-}
 
 
+    .player-buttons button:nth-child(3):hover {
 
-.player-buttons button:nth-child(3):hover{
+        transform: scale(1.08);
 
-    transform:scale(1.08);
+    }
 
-}
 
 
+    /* Shuffle Repeat Active */
 
-/* Shuffle Repeat Active */
+    .active-btn {
 
-.active-btn {
+        color: #1db954 !important;
 
-    color:#1db954 !important;
+    }
 
-}
 
 
+    /* Bottom Row */
 
-/* Bottom Row */
+    .player-bottom {
 
-.player-bottom {
+        width: 90%;
 
-    width:90%;
+        display: flex;
 
-    display:flex;
+        align-items: center;
 
-    align-items:center;
+        justify-content: center;
 
-    justify-content:center;
+        gap: 10px;
 
-    gap:10px;
+        margin-top: 5px;
 
-    margin-top:5px;
+    }
 
-}
 
 
+    .player-bottom span {
 
-.player-bottom span {
+        color: #b3b3b3;
 
-    color:#b3b3b3;
+        font-size: 12px;
 
-    font-size:12px;
+    }
 
-}
 
 
+    /* Song Progress */
 
-/* Song Progress */
+    .progress-range {
 
-.progress-range {
+        width: 45%;
 
-    width:45%;
+        cursor: pointer;
 
-    cursor:pointer;
+    }
 
-}
 
 
+    /* Volume Button */
 
-/* Volume Button */
+    .volume-btn {
 
-.volume-btn {
+        background: transparent !important;
 
-    background:transparent !important;
+        color: white !important;
 
-    color:white !important;
+        width: 30px !important;
 
-    width:30px !important;
+        height: 30px !important;
 
-    height:30px !important;
+    }
 
-}
 
 
+    /* Volume Slider */
 
-/* Volume Slider */
+    .volume-range {
 
-.volume-range {
+        width: 90px;
 
-    width:90px;
+        cursor: pointer;
 
-    cursor:pointer;
+    }
 
-}
 
 
+    /* Volume Percentage */
 
-/* Volume Percentage */
+    .volume-text {
 
-.volume-text {
+        width: 35px;
 
-    width:35px;
+    }
 
-}
 
 
+    /* Hide Audio */
 
-/* Hide Audio */
+    audio {
 
-audio {
+        display: none;
 
-    display:none;
-
-}
+    }

@@ -1,5 +1,5 @@
 console.log("Chart Controller File Loaded");
-const ChartModel = require("../models/ChartModel");
+const ChartModel = require("../models/chartModel");
 
 const BASE_URL = "http://localhost:4000/songs";
 
