@@ -26,6 +26,3 @@ backend/node-mysql-api/.env
 *.njsproj
 *.sln
 *.sw?
-
-# Song files
-backend/node-mysql-api/songs/audio/
